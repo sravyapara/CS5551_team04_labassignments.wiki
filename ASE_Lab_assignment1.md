@@ -1,5 +1,7 @@
-ASE Lab Assignment 1:
-class id:25,
+ASE Lab Assignment 1
+
+class id:25
+
 Project id:4-1
 
 **2)**Create GitHub Account.
