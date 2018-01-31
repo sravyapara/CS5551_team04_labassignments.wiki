@@ -33,4 +33,6 @@ Analytics graph for iteration 3:
 
 5)Draw the class diagram for bank ATM :
 
+Below is the UML diagram for bank ATM.  
+
 ![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/labassignment1/Documentation/ATM_uml_diagram.jpg)
