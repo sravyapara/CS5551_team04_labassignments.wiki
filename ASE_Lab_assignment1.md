@@ -41,6 +41,6 @@ Analytics graph for iteration 3:
 
 Below is the UML diagram for bank ATM.  
 A bank can have many ATM's and customers can go to any ATM .Transaction can be cash withdraw, cash deposit or just taking a mini-statement.
-Type of account can be either savings or check-in account
+Type of account can be either savings or checking account
 
 ![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/labassignment1/Documentation/ATM_uml_diagram.jpg)
