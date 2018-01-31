@@ -21,6 +21,15 @@ Analytics graph for iteration 1:
 
 ![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/labassignment1/documentation/iteration_1.PNG)
 
+Analytics graph for iteration 2:
+
+![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/labassignment1/documentation/iteration_2.PNG)
+
+Analytics graph for iteration 3:
+
+![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/labassignment1/Documentation/Iteration_3_new.PNG)
+
+
 
 5)Draw the class diagram for bank ATM :
 
