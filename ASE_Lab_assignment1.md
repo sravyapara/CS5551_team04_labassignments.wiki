@@ -2,6 +2,14 @@ ASE Lab Assignment 1:
 class id:25,
 Project id:4-1
 
+2)Create GitHub Account.
+Create a repository by name "CS5551_teamname_labassignments".
+Create 2 (Source and Documentation) directories in local GitHub and push it to remote
+
+Source and documentation directories have been created in local and pushed to remote
+
+![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/labassignment1/Documentation/source_1.PNG)
+
 3) Create ZenHub Tool Account.
  Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
