@@ -18,6 +18,8 @@ deployed to android phone:
 
 ![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/Labassignment4/Documentation/loginusername_1.PNG)
 
+Implementing barcode scanner : 
+
 ![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/Labassignment4/Documentation/barcode_scanning.PNG)
 
 ![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/Labassignment4/Documentation/scan2.PNG)
