@@ -20,6 +20,8 @@ deployed to android phone:
 
 Implementing barcode scanner : 
 
+we used camera plug in 
+
 ![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/Labassignment4/Documentation/barcode_scanning.PNG)
 
 ![](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/Labassignment4/Documentation/scan2.PNG)
