@@ -14,4 +14,6 @@ Deploy your project(part/whole) on any of the available public cloud platforms l
 
 Video link : [video url](https://github.com/sravyapara/CS5551_team04_labassignments/blob/master/Labassignment6/video_ase_lab6.mp4)
 
+In this part of the project, we have used google tensor flow , where the camera detects the object and displays the result.
+
 
